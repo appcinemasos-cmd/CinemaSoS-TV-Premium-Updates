@@ -1,0 +1,14 @@
+{
+    "schemaVersion":  1,
+    "packageName":  "app.cinemasos.tvpremium",
+    "versionName":  "0.2.0",
+    "versionCode":  2,
+    "minSdk":  23,
+    "published":  false,
+    "mandatory":  false,
+    "sha256":  "863450e0d626f0ea1b524c190d6785ba226ae5cd8d5fd9ba8a51a7da500a15a7",
+    "sizeBytes":  9196297,
+    "changelog":  [
+                      "Version de reference avant Update Center"
+                  ]
+}
